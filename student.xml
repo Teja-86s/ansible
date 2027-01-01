@@ -1,0 +1,57 @@
+<!-- List of student objects -->
+<students>
+    <!-- Object -->
+    <student>
+        <name>"Teja palaka"</name>
+        <DOB>29-08-1998</DOB/>
+        <Age>28</Age/>
+        <!-- List of objects -->
+        <Addresses>
+            <!-- / Object -->
+            <Address type="PER">
+                <Street>Palakavari Street</Street>
+                <Door nbr>=1-110</Door nbr>
+                <PIN>531032<PIN/>
+            </Address>
+            <Address type="CURRENT">
+                Street>moolapeta Street</Street>
+                <Door nbr>=1-110</Door nbr>
+                <PIN>531032</PIN>
+            </Address>
+        </Addresses>
+        <!-- List of String -->
+        <Skills>
+            <skill>Linux</Skill>
+            <skill>shell script</Skill>
+            <skill>ansible</Skill>
+        </Skills>
+    </student>
+    <!-- Object -->
+    <student>
+        <name>"ramu"</name>
+        <DOB>29-08-1998</DOB/>
+        <Age>28</Age/>
+        <!-- List of objects -->
+        <Addresses>
+            <!-- / Object -->
+            <Address type="PER">
+                <Street>Palakavari Street</Street>
+                <Door nbr>=1-110</Door nbr>
+                <PIN>531032<PIN/>
+            </Address>
+            <Address type="CURRENT">
+                Street>moolapeta Street</Street>
+                <Door nbr>=1-110</Door nbr>
+                <PIN>531032</PIN>
+            </Address>
+        </Addresses>
+        <!-- List of String -->
+        <Skills>
+            <skill>Linux</Skill>
+            <skill>shell script</Skill>
+            <skill>ansible</Skill>
+        </Skills>
+    </student>
+</students>
+
+<!-- <Name>Teja</Name> -->

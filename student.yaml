@@ -1,0 +1,39 @@
+- name: "Teja Palaka"
+  dob: "29-08-1998"
+  age: 28
+  addresses:
+  # object
+  - door no: 1-1110
+    street: "gandhi nagar"
+    city: hyderabd
+    pin: 534565
+    type: current
+  - door no: 1-1110
+    street: "gandhi nagar"
+    city: hyderabd
+    pin: 534565
+    type: current
+  skills:
+  - java
+  - devops
+  - cloud
+   
+- name: "rama sitha"
+  dob: "29-08-1998"
+  age: 28
+  addresses:
+  # object
+  - door no: 1-1110
+    street: "gandhi nagar"
+    city: hyderabd
+    pin: 534565
+    type: current
+  - door no: 1-1110
+    street: "gandhi nagar"
+    city: hyderabd
+    pin: 534565
+    type: current
+  skills:
+  - java
+  - devops
+  - cloud

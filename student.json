@@ -1,0 +1,46 @@
+{
+    "name": "sivakumar reddy",
+    "dob": "01-01-01",
+    "addresses": [
+        {
+            "type": "current",
+            "doono": "1-23",
+            "street": "gandhi nagar",
+            "city": "hyd",
+            "pin": 50082
+        },
+        {
+            "type": "perm",
+            "doono": "1-23",
+            "street": "gandhi nagar",
+            "city": "hyd",
+            "pin": 50082
+        }
+    ],
+    "skills": ["java", "devops", "cloud"]
+}
+
+// JASON represents data with in {} and internal type data in [] with "__"
+
+// {
+//     "name": "palaka teja"
+//     "dob": "10-10-01"
+//     "age": 28
+//     "addresses": [
+//         {
+//             "type": "current"
+//             "d-no": "1-110"
+//             "street": "gandhi nagar",
+//             "city": "hyd",
+//             "pin": 531001
+//         }
+//         {
+//             "type": "Per"
+//             "d-no": "1-10"
+//             "street": "gandhi nagar",
+//             "city": "hyd",
+//             "pin": 531001
+//         }
+//     ],
+//     "Skills": ["devops","linux","aws"]  
+// }

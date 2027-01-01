@@ -14,3 +14,11 @@
       name: nginx
       state: started
       enabled: yes
+
+
+# First time run: Nginx install అవుతుంది, service start అవుతుంది. Output లో changed (yellow) కనిపిస్తుంది.
+
+# Second time run: ఇప్పటికే install అయి, running లో ఉంది కాబట్టి ok (green) కనిపిస్తుంది.
+
+# Third time run: మళ్లీ ok వస్తుంది. Unnecessary changes జరగవు.
+# ansible-playbook -i inventory.ini -e ansible_user=ec2-user -e ansible_password=DevOps321 02-nginx.yaml
